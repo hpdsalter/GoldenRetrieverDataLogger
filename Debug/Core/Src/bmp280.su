@@ -1,0 +1,4 @@
+../Core/Src/bmp280.c:7:19:BMP280_Init	64	static
+../Core/Src/bmp280.c:61:16:BMP280_CompensateTemp	24	static
+../Core/Src/bmp280.c:72:17:BMP280_CompensatePress	328	static
+../Core/Src/bmp280.c:91:19:BMP280_Read	72	static

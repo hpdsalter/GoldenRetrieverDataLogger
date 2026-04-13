@@ -1,0 +1,10 @@
+../Core/Src/sd_card.c:7:13:CS_Low	16	static
+../Core/Src/sd_card.c:8:13:CS_High	16	static
+../Core/Src/sd_card.c:10:16:SPI_TxRx	32	static
+../Core/Src/sd_card.c:17:13:SPI_TxMulti	24	static
+../Core/Src/sd_card.c:22:13:SPI_RxMulti	32	static
+../Core/Src/sd_card.c:28:16:SD_SendCmd	40	static
+../Core/Src/sd_card.c:56:9:SD_Init	48	static
+../Core/Src/sd_card.c:150:9:SD_ReadBlock	40	static
+../Core/Src/sd_card.c:182:9:SD_WriteBlock	40	static
+../Core/Src/sd_card.c:223:9:SD_GetSectorCount	56	static

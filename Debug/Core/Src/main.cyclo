@@ -1,0 +1,10 @@
+../Core/Src/main.c:80:13:LED_Init	1
+../Core/Src/main.c:92:13:LED_On	1
+../Core/Src/main.c:93:13:LED_Off	1
+../Core/Src/main.c:96:13:LED_ErrorBlink	2
+../Core/Src/main.c:115:5:main	5
+../Core/Src/main.c:190:6:SystemClock_Config	3
+../Core/Src/main.c:233:16:DataLogger_Init	8
+../Core/Src/main.c:276:13:DataLogger_WriteHeader	1
+../Core/Src/main.c:284:13:DataLogger_LogEntry	2
+../Core/Src/main.c:311:6:Error_Handler	1
